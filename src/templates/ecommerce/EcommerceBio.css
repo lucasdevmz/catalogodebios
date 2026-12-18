@@ -1,0 +1,252 @@
+:root {
+  --ecom-bg: #f8f9fb;
+  --ecom-gradient: radial-gradient(circle at top, #e8ecf8 0%, #f8f9fb 60%);
+  --ecom-surface: #ffffff;
+  --ecom-surface-hover: #f3f4f8;
+  --ecom-border: #e5e7eb;
+  --ecom-border-hover: #111827;
+  --ecom-accent: #111827;
+  --ecom-highlight: #4f46e5;
+  --ecom-text: #111827;
+  --ecom-muted: #6b7280;
+  --ecom-radius: 14px;
+}
+
+.ecom-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: var(--ecom-bg);
+  background-image: var(--ecom-gradient);
+  color: var(--ecom-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.ecom-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header */
+.ecom-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ecom-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ecom-accent), var(--ecom-highlight));
+  margin-bottom: 14px;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.14);
+}
+
+.ecom-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--ecom-surface);
+}
+
+.ecom-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ecom-highlight);
+  margin-bottom: 4px;
+}
+
+.ecom-name {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ecom-bio {
+  font-size: 0.92rem;
+  color: var(--ecom-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 335px;
+}
+
+.ecom-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.ecom-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--ecom-text);
+  background: var(--ecom-surface);
+  border: 1px solid var(--ecom-border);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Cards */
+.ecom-links {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.ecom-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 16px;
+  border-radius: var(--ecom-radius);
+  background: var(--ecom-surface);
+  border: 1px solid var(--ecom-border);
+  color: var(--ecom-text);
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.03);
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.ecom-card:hover {
+  transform: translateY(-2px);
+  background: var(--ecom-surface-hover);
+  border-color: var(--ecom-border-hover);
+  box-shadow: 0 10px 20px rgba(17, 24, 39, 0.06);
+}
+
+.ecom-card:active {
+  transform: scale(0.98);
+}
+
+/* Destaque - Nova Coleção */
+.ecom-card--featured {
+  background: var(--ecom-accent);
+  border-color: var(--ecom-accent);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.22);
+}
+
+.ecom-card--featured .ecom-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ecom-card--featured .ecom-icon {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.ecom-card--featured:hover {
+  background: #1f2937;
+  border-color: #1f2937;
+}
+
+.ecom-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  color: var(--ecom-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ecom-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.ecom-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ecom-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.ecom-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: var(--ecom-highlight);
+  color: #ffffff;
+}
+
+.ecom-subtitle {
+  font-size: 0.8rem;
+  color: var(--ecom-muted);
+}
+
+.ecom-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.65;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.ecom-card:hover .ecom-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Footer */
+.ecom-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.ecom-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.ecom-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ecom-surface);
+  border: 1px solid var(--ecom-border);
+  color: var(--ecom-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.ecom-social-btn:hover {
+  color: var(--ecom-accent);
+  border-color: var(--ecom-accent);
+  transform: translateY(-2px);
+}
+
+.ecom-copy {
+  font-size: 0.75rem;
+  color: var(--ecom-muted);
+}

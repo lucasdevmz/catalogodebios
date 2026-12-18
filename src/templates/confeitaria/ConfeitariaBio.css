@@ -1,0 +1,261 @@
+:root {
+  --conf-bg: #fdf7f5;
+  --conf-gradient: radial-gradient(circle at top, #f7e4df 0%, #fdf7f5 62%);
+  --conf-surface: #ffffff;
+  --conf-surface-hover: #fffaf8;
+  --conf-border: rgba(159, 64, 79, 0.14);
+  --conf-border-hover: rgba(159, 64, 79, 0.35);
+  --conf-accent: #9f404f;
+  --conf-accent-dark: #7d2e3b;
+  --conf-text: #2c181b;
+  --conf-muted: #785a5e;
+  --conf-radius: 16px;
+}
+
+.conf-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: var(--conf-bg);
+  background-image: var(--conf-gradient);
+  color: var(--conf-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.conf-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* Header */
+.conf-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.conf-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d98290, var(--conf-accent-dark));
+  margin-bottom: 14px;
+  box-shadow: 0 10px 24px rgba(159, 64, 79, 0.18);
+}
+
+.conf-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--conf-surface);
+}
+
+.conf-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  color: var(--conf-accent);
+  margin-bottom: 4px;
+}
+
+.conf-name {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.conf-bio {
+  font-size: 0.92rem;
+  color: var(--conf-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 340px;
+}
+
+.conf-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.conf-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--conf-muted);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--conf-border);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Cards */
+.conf-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.conf-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 16px;
+  border-radius: var(--conf-radius);
+  background: var(--conf-surface);
+  border: 1px solid var(--conf-border);
+  color: var(--conf-text);
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(44, 24, 27, 0.04);
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.conf-card:hover {
+  transform: translateY(-2px);
+  background: var(--conf-surface-hover);
+  border-color: var(--conf-border-hover);
+  box-shadow: 0 10px 22px rgba(44, 24, 27, 0.07);
+}
+
+.conf-card:active {
+  transform: scale(0.98);
+}
+
+/* Destaque - Encomendas */
+.conf-card--featured {
+  background: linear-gradient(135deg, #b54d5e, var(--conf-accent-dark));
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(159, 64, 79, 0.26);
+}
+
+.conf-card--featured .conf-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.conf-card--featured .conf-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.conf-card--featured:hover {
+  box-shadow: 0 12px 28px rgba(159, 64, 79, 0.36);
+
+  .conf-icon, .conf-badge {
+    color: #373535;
+    background-color: #d8d5d5;
+  }
+
+  .conf-title, .conf-subtitle {
+    color: #373535;
+  }
+}
+
+.conf-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: rgba(159, 64, 79, 0.1);
+  color: var(--conf-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.conf-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.conf-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.conf-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.conf-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.conf-subtitle {
+  font-size: 0.8rem;
+  color: var(--conf-muted);
+}
+
+.conf-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.65;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.conf-card:hover .conf-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Footer */
+.conf-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.conf-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.conf-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--conf-surface);
+  border: 1px solid var(--conf-border);
+  color: var(--conf-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.conf-social-btn:hover {
+  color: var(--conf-accent);
+  border-color: var(--conf-accent);
+  transform: translateY(-2px);
+}
+
+.conf-copy {
+  font-size: 0.75rem;
+  color: var(--conf-muted);
+  opacity: 0.8;
+}

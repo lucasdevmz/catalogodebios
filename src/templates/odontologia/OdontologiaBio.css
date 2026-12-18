@@ -1,0 +1,253 @@
+:root {
+  --odonto-bg: #f2f8fa;
+  --odonto-gradient: radial-gradient(circle at top, #d9eef4 0%, #f2f8fa 62%);
+  --odonto-surface: #ffffff;
+  --odonto-surface-hover: #f8fcfd;
+  --odonto-border: rgba(14, 116, 144, 0.14);
+  --odonto-border-hover: rgba(14, 116, 144, 0.36);
+  --odonto-accent: #0e7490;
+  --odonto-accent-dark: #155e75;
+  --odonto-text: #0f2933;
+  --odonto-muted: #52707a;
+  --odonto-radius: 16px;
+}
+
+.odonto-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: var(--odonto-bg);
+  background-image: var(--odonto-gradient);
+  color: var(--odonto-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.odonto-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* Header */
+.odonto-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.odonto-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #06b6d4, var(--odonto-accent-dark));
+  margin-bottom: 14px;
+  box-shadow: 0 10px 24px rgba(14, 116, 144, 0.16);
+}
+
+.odonto-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--odonto-surface);
+}
+
+.odonto-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--odonto-accent);
+  margin-bottom: 4px;
+}
+
+.odonto-name {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.odonto-bio {
+  font-size: 0.92rem;
+  color: var(--odonto-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 340px;
+}
+
+.odonto-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.odonto-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--odonto-muted);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--odonto-border);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Cards */
+.odonto-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.odonto-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 16px;
+  border-radius: var(--odonto-radius);
+  background: var(--odonto-surface);
+  border: 1px solid var(--odonto-border);
+  color: var(--odonto-text);
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(15, 41, 51, 0.04);
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.odonto-card:hover {
+  transform: translateY(-2px);
+  background: var(--odonto-surface-hover);
+  border-color: var(--odonto-border-hover);
+  box-shadow: 0 10px 22px rgba(15, 41, 51, 0.07);
+}
+
+.odonto-card:active {
+  transform: scale(0.98);
+}
+
+/* Destaque - Avaliação */
+.odonto-card--featured {
+  background: linear-gradient(135deg, #0891b2, var(--odonto-accent-dark));
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(14, 116, 144, 0.25);
+}
+
+.odonto-card--featured .odonto-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.odonto-card--featured .odonto-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.odonto-card--featured:hover {
+  box-shadow: 0 12px 28px rgba(14, 116, 144, 0.35);
+  background-color: #0891b2;
+}
+
+.odonto-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: rgba(14, 116, 144, 0.1);
+  color: var(--odonto-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.odonto-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.odonto-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.odonto-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.odonto-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.odonto-subtitle {
+  font-size: 0.8rem;
+  color: var(--odonto-muted);
+}
+
+.odonto-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.65;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.odonto-card:hover .odonto-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Footer */
+.odonto-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.odonto-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.odonto-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--odonto-surface);
+  border: 1px solid var(--odonto-border);
+  color: var(--odonto-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.odonto-social-btn:hover {
+  color: var(--odonto-accent);
+  border-color: var(--odonto-accent);
+  transform: translateY(-2px);
+}
+
+.odonto-copy {
+  font-size: 0.75rem;
+  color: var(--odonto-muted);
+  opacity: 0.8;
+}

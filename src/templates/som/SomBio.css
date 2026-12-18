@@ -1,0 +1,250 @@
+:root {
+  --som-bg: #0b0713;
+  --som-gradient: radial-gradient(circle at top, #2a1347 0%, #0b0713 64%);
+  --som-surface: #160f24;
+  --som-surface-hover: #211636;
+  --som-border: rgba(192, 132, 252, 0.18);
+  --som-border-hover: rgba(232, 121, 249, 0.45);
+  --som-primary: #c026d3;
+  --som-secondary: #7c3aed;
+  --som-text: #faf5ff;
+  --som-muted: #c4b5fd;
+  --som-radius: 15px;
+}
+
+.som-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: var(--som-bg);
+  background-image: var(--som-gradient);
+  color: var(--som-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.som-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* Header */
+.som-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.som-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e879f9, var(--som-secondary));
+  margin-bottom: 14px;
+  box-shadow: 0 10px 28px rgba(192, 38, 211, 0.25);
+}
+
+.som-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--som-bg);
+}
+
+.som-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #e879f9;
+  margin-bottom: 4px;
+}
+
+.som-name {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.som-bio {
+  font-size: 0.92rem;
+  color: var(--som-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 335px;
+}
+
+.som-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.som-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--som-muted);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Cards */
+.som-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.som-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 16px;
+  border-radius: var(--som-radius);
+  background: var(--som-surface);
+  border: 1px solid var(--som-border);
+  color: var(--som-text);
+  text-decoration: none;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.som-card:hover {
+  transform: translateY(-2px);
+  background: var(--som-surface-hover);
+  border-color: var(--som-border-hover);
+}
+
+.som-card:active {
+  transform: scale(0.98);
+}
+
+/* Destaque - Booking / Orçamento */
+.som-card--featured {
+  background: linear-gradient(135deg, var(--som-primary), var(--som-secondary));
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(192, 38, 211, 0.32);
+}
+
+.som-card--featured .som-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.som-card--featured .som-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.som-card--featured:hover {
+  box-shadow: 0 12px 30px rgba(192, 38, 211, 0.44);
+}
+
+.som-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(192, 38, 211, 0.16);
+  color: #e879f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.som-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.som-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.som-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.som-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+}
+
+.som-subtitle {
+  font-size: 0.8rem;
+  color: var(--som-muted);
+}
+
+.som-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.som-card:hover .som-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Footer */
+.som-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.som-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.som-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--som-surface);
+  border: 1px solid var(--som-border);
+  color: var(--som-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.som-social-btn:hover {
+  color: #e879f9;
+  border-color: #e879f9;
+  transform: translateY(-2px);
+}
+
+.som-copy {
+  font-size: 0.75rem;
+  color: var(--som-muted);
+  opacity: 0.75;
+}

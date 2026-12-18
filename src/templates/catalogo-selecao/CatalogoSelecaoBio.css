@@ -1,0 +1,324 @@
+:root {
+  --catsel-bg: #080d12;
+  --catsel-gradient: radial-gradient(circle at top, #122922 0%, #080d12 64%);
+  --catsel-surface: #0f1816;
+  --catsel-surface-hover: #15221f;
+  --catsel-border: rgba(52, 211, 153, 0.16);
+  --catsel-border-selected: rgba(52, 211, 153, 0.65);
+  --catsel-accent: #10b981;
+  --catsel-accent-strong: #059669;
+  --catsel-text: #f3faf7;
+  --catsel-muted: #98b3aa;
+  --catsel-radius: 15px;
+}
+
+.catsel-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+  background-color: var(--catsel-bg);
+  background-image: var(--catsel-gradient);
+  color: var(--catsel-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.catsel-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Header */
+.catsel-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.catsel-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #34d399, var(--catsel-accent-strong));
+  margin-bottom: 14px;
+  box-shadow: 0 10px 26px rgba(16, 185, 129, 0.22);
+}
+
+.catsel-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--catsel-bg);
+}
+
+.catsel-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  color: #34d399;
+  margin-bottom: 4px;
+}
+
+.catsel-name {
+  font-size: 1.52rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.catsel-bio {
+  font-size: 0.9rem;
+  color: var(--catsel-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 340px;
+}
+
+.catsel-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.catsel-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  color: var(--catsel-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Abas */
+.catsel-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.catsel-tab {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--catsel-border);
+  background: var(--catsel-surface);
+  color: var(--catsel-muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.catsel-tab:hover {
+  border-color: var(--catsel-border-selected);
+  color: var(--catsel-text);
+}
+
+.catsel-tab--active {
+  background: linear-gradient(135deg, #34d399, var(--catsel-accent-strong));
+  border-color: transparent;
+  color: #05120d;
+}
+
+/* Cards Selecionáveis */
+.catsel-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.catsel-card {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--catsel-radius);
+  background: var(--catsel-surface);
+  border: 1px solid var(--catsel-border);
+  color: var(--catsel-text);
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.catsel-card:hover {
+  transform: translateY(-2px);
+  background: var(--catsel-surface-hover);
+}
+
+.catsel-card--selected {
+  background: rgba(16, 185, 129, 0.11);
+  border-color: var(--catsel-border-selected);
+}
+
+.catsel-thumb {
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.catsel-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 3px;
+}
+
+.catsel-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.catsel-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.catsel-group {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.14);
+  padding: 2px 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.catsel-desc {
+  font-size: 0.76rem;
+  color: var(--catsel-muted);
+  line-height: 1.35;
+}
+
+.catsel-price {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #f3faf7;
+  margin-top: 2px;
+}
+
+.catsel-check {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--catsel-text);
+  flex-shrink: 0;
+}
+
+.catsel-card--selected .catsel-check {
+  background: var(--catsel-accent);
+  color: #05120d;
+}
+
+/* Resumo e Envio */
+.catsel-summary {
+  padding: 15px;
+  border-radius: var(--catsel-radius);
+  background: var(--catsel-surface);
+  border: 1px solid var(--catsel-border-selected);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.catsel-summary-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.catsel-summary-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  color: var(--catsel-muted);
+  font-weight: 600;
+}
+
+.catsel-summary-total {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #34d399;
+}
+
+.catsel-send-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #34d399, var(--catsel-accent-strong));
+  color: #05120d;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(16, 185, 129, 0.24);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.catsel-send-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(16, 185, 129, 0.34);
+}
+
+/* Footer */
+.catsel-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.catsel-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.catsel-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--catsel-surface);
+  border: 1px solid var(--catsel-border);
+  color: var(--catsel-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.catsel-social-btn:hover {
+  color: #34d399;
+  border-color: #34d399;
+  transform: translateY(-2px);
+}
+
+.catsel-copy {
+  font-size: 0.75rem;
+  color: var(--catsel-muted);
+  opacity: 0.75;
+}

@@ -1,0 +1,252 @@
+:root {
+  --viag-bg: #07131c;
+  --viag-gradient: radial-gradient(circle at top, #0f3047 0%, #07131c 64%);
+  --viag-surface: #0d1e2b;
+  --viag-surface-hover: #142b3d;
+  --viag-border: rgba(45, 212, 191, 0.16);
+  --viag-border-hover: rgba(45, 212, 191, 0.42);
+  --viag-accent: #14b8a6;
+  --viag-accent-dark: #0d9488;
+  --viag-text: #f0f9ff;
+  --viag-muted: #9ec0d4;
+  --viag-radius: 15px;
+}
+
+.viag-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: var(--viag-bg);
+  background-image: var(--viag-gradient);
+  color: var(--viag-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.viag-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* Header */
+.viag-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.viag-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2dd4bf, #f59e0b);
+  margin-bottom: 14px;
+  box-shadow: 0 10px 26px rgba(20, 184, 166, 0.22);
+}
+
+.viag-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--viag-bg);
+}
+
+.viag-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #2dd4bf;
+  margin-bottom: 4px;
+}
+
+.viag-name {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.viag-bio {
+  font-size: 0.92rem;
+  color: var(--viag-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 340px;
+}
+
+.viag-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.viag-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--viag-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Cards */
+.viag-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.viag-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 16px;
+  border-radius: var(--viag-radius);
+  background: var(--viag-surface);
+  border: 1px solid var(--viag-border);
+  color: var(--viag-text);
+  text-decoration: none;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.viag-card:hover {
+  transform: translateY(-2px);
+  background: var(--viag-surface-hover);
+  border-color: var(--viag-border-hover);
+}
+
+.viag-card:active {
+  transform: scale(0.98);
+}
+
+/* Destaque - Cotação */
+.viag-card--featured {
+  background: linear-gradient(135deg, var(--viag-accent), var(--viag-accent-dark));
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #041312;
+  box-shadow: 0 10px 24px rgba(20, 184, 166, 0.26);
+}
+
+.viag-card--featured .viag-subtitle {
+  color: rgba(4, 19, 18, 0.82);
+}
+
+.viag-card--featured .viag-icon {
+  background: rgba(4, 19, 18, 0.14);
+  color: #041312;
+}
+
+.viag-card--featured:hover {
+  box-shadow: 0 12px 28px rgba(20, 184, 166, 0.36);
+  background-color: #0d9488;
+}
+
+.viag-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(20, 184, 166, 0.14);
+  color: #2dd4bf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.viag-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.viag-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.viag-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.viag-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(4, 19, 18, 0.16);
+  color: #041312;
+}
+
+.viag-subtitle {
+  font-size: 0.8rem;
+  color: var(--viag-muted);
+}
+
+.viag-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.viag-card:hover .viag-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Footer */
+.viag-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.viag-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.viag-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--viag-surface);
+  border: 1px solid var(--viag-border);
+  color: var(--viag-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.viag-social-btn:hover {
+  color: #2dd4bf;
+  border-color: #2dd4bf;
+  transform: translateY(-2px);
+}
+
+.viag-copy {
+  font-size: 0.75rem;
+  color: var(--viag-muted);
+  opacity: 0.75;
+}
+

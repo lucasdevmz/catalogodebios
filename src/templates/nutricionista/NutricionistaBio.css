@@ -1,0 +1,262 @@
+:root {
+  --nutri-bg: #f3f7f4;
+  --nutri-gradient: radial-gradient(circle at top, #dcebe0 0%, #f3f7f4 62%);
+  --nutri-surface: #ffffff;
+  --nutri-surface-hover: #f9fcfa;
+  --nutri-border: rgba(21, 128, 61, 0.14);
+  --nutri-border-hover: rgba(21, 128, 61, 0.36);
+  --nutri-primary: #13602f;
+  --nutri-primary-dark: #166534;
+  --nutri-text: #142219;
+  --nutri-muted: #526659;
+  --nutri-radius: 16px;
+}
+
+.nutri-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: var(--nutri-bg);
+  background-image: var(--nutri-gradient);
+  color: var(--nutri-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.nutri-container {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* Header */
+.nutri-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.nutri-avatar-wrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #22c55e, var(--nutri-primary-dark));
+  margin-bottom: 14px;
+  box-shadow: 0 10px 24px rgba(21, 128, 61, 0.16);
+}
+
+.nutri-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--nutri-surface);
+}
+
+.nutri-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--nutri-primary);
+  margin-bottom: 4px;
+}
+
+.nutri-name {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.nutri-bio {
+  font-size: 0.92rem;
+  color: var(--nutri-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 340px;
+}
+
+.nutri-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.nutri-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--nutri-muted);
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--nutri-border);
+  padding: 5px 10px;
+  border-radius: 99px;
+}
+
+/* Cards */
+.nutri-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nutri-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 16px;
+  border-radius: var(--nutri-radius);
+  background: var(--nutri-surface);
+  border: 1px solid var(--nutri-border);
+  color: var(--nutri-text);
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(20, 34, 25, 0.04);
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.nutri-card:hover {
+  transform: translateY(-2px);
+  background: var(--nutri-surface-hover);
+  border-color: var(--nutri-border-hover);
+  box-shadow: 0 10px 22px rgba(20, 34, 25, 0.07);
+}
+
+.nutri-card:active {
+  transform: scale(0.98);
+}
+
+/* Destaque - Consulta */
+.nutri-card--featured {
+  background: linear-gradient(135deg, #145ed6, var(--nutri-primary-dark));
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(21, 128, 61, 0.25);
+}
+
+.nutri-card--featured .nutri-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.nutri-card--featured .nutri-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.nutri-card--featured:hover  {
+  box-shadow: 0 12px 28px rgba(21, 128, 61, 0.34);
+  color: #526659;
+  .nutri-icon, .nutri-badge, .nutri-subtitle {
+    color: #526659;
+  }
+  .nutri-icon {
+    background-color: #dcebe0;
+  }
+  .nutri-badge {
+    background-color: #dcebe0;
+  }
+}
+
+.nutri-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: rgba(21, 128, 61, 0.1);
+  color: var(--nutri-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nutri-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.nutri-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nutri-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.nutri-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.nutri-subtitle {
+  font-size: 0.8rem;
+  color: var(--nutri-muted);
+}
+
+.nutri-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.65;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.nutri-card:hover .nutri-arrow {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Footer */
+.nutri-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.nutri-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.nutri-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--nutri-surface);
+  border: 1px solid var(--nutri-border);
+  color: var(--nutri-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.nutri-social-btn:hover {
+  color: var(--nutri-surface);
+  border-color: var(--nutri-primary-dark);
+  transform: translateY(-2px);
+}
+
+.nutri-copy {
+  font-size: 0.75rem;
+  color: var(--nutri-muted);
+  opacity: 0.8;
+}
