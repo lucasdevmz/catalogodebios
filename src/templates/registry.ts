@@ -20,6 +20,7 @@ import { AutomotivoBio } from './automotivo/AutomotivoBio';
 import { CatalogoDiretoBio } from './catalogo-direto/CatalogoDiretoBio';
 import CatalogoSelecaoBio from './catalogo-selecao/CatalogoSelecaoBio';
 import CatalogoVariacoesBio from './catalogo-variacoes/CatalogoVariacoesBio';
+import { SalesPage } from './salesPage/SalesPage';
 
 export interface BioTemplateMeta {
   slug: string;
@@ -206,4 +207,12 @@ export const BIO_TEMPLATES: BioTemplateMeta[] = [
       'Grade visual em 2 colunas onde o cliente escolhe tamanho, cor ou opção e envia o pedido detalhado no WhatsApp.',
     Component: CatalogoVariacoesBio,
   },
+  {
+    slug: 'paginda-de-vendas',
+    name: 'Página de vendas',
+    niche: 'Produtos & Vendas',
+    styleTag: 'Dark',
+    description: 'Página de venda de produtos online',
+    Component: SalesPage
+  }
 ];
